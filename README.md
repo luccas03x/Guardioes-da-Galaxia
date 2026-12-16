@@ -1,4 +1,4 @@
-<h1 align="center">🚀 Guardiões da Galáxia</h1>
+<h1 align="center">🛸 Guardiões da Galáxia</h1>
 
 <p align="center">
   Um site dos Guardiões da Galáxia em que você navega entre os personagens: o fundo desliza para o próximo herói e o nome dele aparece com um efeito de letras embaralhadas.
