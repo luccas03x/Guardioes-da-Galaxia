@@ -16,6 +16,7 @@
 
 #images {
   position: absolute;
+  width: 100%;
   transition: all 0.8s;
 }
 
