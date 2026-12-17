@@ -59,4 +59,6 @@ Como usar:
 
 ## 🙏 Créditos
 
-Projeto feito acompanhando a aula do [**Leo Vargas**](https://www.youtube.com/watch?v=NdQ9k3SWrRc) no YouTube. O layout, as imagens e a fonte vieram do material da aula. Os Guardiões da Galáxia e os seus personagens pertencem à **Marvel**. Esse é um projeto de estudo. O arquivo de licença (MIT) veio junto com o código base, com os direitos da **Rayanne Ramos**.
+Os Guardiões da Galáxia e os seus personagens pertencem à **Marvel**. Esse é um projeto de estudo feito acompanhando a aula do [**Leo Vargas**](https://www.youtube.com/watch?v=NdQ9k3SWrRc) no YouTube. O layout, as imagens e a fonte vieram do material da aula.
+
+O arquivo de licença (MIT) veio junto com o código base, com os direitos da **Rayanne Ramos**.
